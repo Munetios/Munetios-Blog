@@ -1,5 +1,53 @@
 export const releases = [
   {
+    slug: "launching-munetios-drive",
+    title: "Launching Munetios Drive",
+    date: "2026-12-02",
+    category: "release",
+    icon: "cloud",
+    summary: "Munetios Drive launched December 2, 2026, with 50 GB of cloud storage, file management, previews, and a customizable interface.",
+    body: `<p>On <strong>December 2, 2026</strong>, we officially launched <strong>Munetios Drive</strong>, a privacy-focused cloud storage and file management experience built for the Munetios productivity workspace.</p>
+      <h2>Cloud storage made for your workspace</h2>
+      <p>Munetios Drive includes <strong>50 GB of storage</strong> for organizing files and folders, opening file previews, and managing content in one place. Sign in with your existing Munetios Account—there is no separate Drive account to create.</p>
+      <p>The app includes appearance customization, our Munetios UI v4 typography, and a Liquid Glass interface. As with the rest of the Munetios platform, Drive has no ads.</p>
+      <h2>Privacy and protected content</h2>
+      <p>We are also updating how we describe encryption across Munetios. Standard stored files use encryption at rest and data is protected in transit when transferred over secure connections. End-to-end encryption remains available for content protected in a <strong>locked folder in Munetios Drive</strong> and for <strong>locked documents in Munetios OmniWrite</strong>.</p>
+      <p><a href="#/post/updates-to-privacy">Read our Updates to Privacy announcement</a> for the reasons behind this approach and the differences between encryption at rest, encryption in transit, and end-to-end encryption.</p>`,
+    tags: ["Munetios Drive", "Cloud Storage", "Launch", "Privacy"],
+  },
+  {
+    slug: "updates-to-privacy",
+    title: "Updates to Privacy",
+    date: "2026-12-03",
+    category: "announcement",
+    icon: "shield_lock",
+    summary: "Why end-to-end encryption is difficult to maintain across accounts, and how Munetios will protect standard files while keeping E2EE for locked content.",
+    body: `<p>Privacy remains central to Munetios. We want to explain an important update to our approach to encryption, including the challenges we encountered with end-to-end encryption (E2EE), the protections we are using for regular content, and where E2EE will remain available.</p>
+      <h2>Why end-to-end encryption has been difficult</h2>
+      <p>End-to-end encryption is designed so that only authorized users' devices hold the keys needed to decrypt their content. This is an important privacy protection, but supporting it reliably across an account-based productivity workspace is challenging.</p>
+      <p>When someone signs in on a new device, resets a password, shares a file, collaborates on a document, or needs to recover an account, the service must help them access their data <em>without</em> receiving the keys that would allow the server to read it. Keeping encryption keys secure while making these experiences straightforward has been difficult for Munetios. File previews, synchronization, and recovery add further complexity.</p>
+      <p>Rather than claim that every file is end-to-end encrypted while we continue working through these challenges, we are explaining the protections used for different types of content.</p>
+      <h2>Encryption at rest and encryption in transit</h2>
+      <p>For standard content, Munetios is moving toward using <strong>encryption at rest</strong> and <strong>encryption in transit</strong>, as appropriate to how that content is stored and transferred.</p>
+      <ul>
+        <li><strong>Encryption at rest</strong> protects stored files and other data on storage systems. It helps protect data if underlying storage is accessed without authorization.</li>
+        <li><strong>Encryption in transit</strong> protects data while it travels between a device and the service over secure connections, such as HTTPS/TLS.</li>
+      </ul>
+      <p>These protections serve different purposes and are commonly used together. Neither is the same as E2EE: with ordinary server-managed encryption, an authorized server may technically be capable of processing decrypted content. Munetios' privacy commitment is that <strong>we do not read users' personal files</strong>; that commitment should not be mistaken for a claim that our servers are technically unable to decrypt all standard files.</p>
+      <h2>Where end-to-end encryption remains available</h2>
+      <p>We are <strong>not eliminating end-to-end encryption</strong>. E2EE remains available for content that users explicitly protect using these features:</p>
+      <ul>
+        <li><strong>Munetios Drive locked folders:</strong> files placed inside a locked folder are protected with end-to-end encryption.</li>
+        <li><strong>Munetios OmniWrite locked documents:</strong> documents protected with the lock feature retain end-to-end encryption.</li>
+      </ul>
+      <p>For these protected areas, E2EE is intended to keep decryption keys under the control of authorized users rather than Munetios servers. That stronger protection can also make recovery more difficult if a user loses access to their keys or authorized devices.</p>
+      <h2>What this means for your privacy</h2>
+      <p>Standard files can be protected in storage and during transfer without being E2EE. Locked folders and locked documents offer an additional layer of privacy for sensitive content. We will continue to be clear about the difference between <strong>Munetios not reading files as a matter of policy</strong> and <strong>Munetios being technically unable to decrypt E2EE content</strong>.</p>
+      <p>Our goal is to maintain useful, reliable workspace features without overstating what encryption can guarantee. Thank you for trusting Munetios with your work.</p>
+      <p><a href="#/post/launching-munetios-drive">Read about the December 2 launch of Munetios Drive</a>.</p>`,
+    tags: ["Munetios", "Privacy", "Encryption", "E2EE", "Drive", "OmniWrite"],
+  },
+  {
     slug: "a-new-look-for-munetios-supanotes-and-tasks",
     title: "A New Look for Munetios SupaNotes and Tasks",
     date: "2026-11-25",

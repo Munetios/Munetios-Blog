@@ -1,6 +1,6 @@
 import { archive } from "./blog-archive.js";
-import { releases } from "./blog-releases.js?v=2026-12-03-privacy-drive-fix";
-import { matchLocale, messages } from "./blog-i18n.js?v=2026-12-03-privacy-drive-fix";
+import { releases } from "./blog-releases.js?v=2026-12-07-meet-classroom";
+import { matchLocale, messages } from "./blog-i18n.js?v=2026-12-07-meet-classroom";
 
 const buildVersion = new URL(import.meta.url).searchParams.get("v");
 const siteName = "Munetios Blog";

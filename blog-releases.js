@@ -1,5 +1,35 @@
 export const releases = [
   {
+    slug: "introducing-munetios-classroom",
+    title: "Introducing Munetios Classroom",
+    date: "2026-12-07",
+    category: "release",
+    icon: "school",
+    summary: "Munetios Classroom launched in December 2026, bringing classroom learning and teacher-managed activities into the Munetios education experience.",
+    body: `<p><strong>Munetios Classroom</strong> launched in <strong>December 2026</strong> as part of the Munetios education experience. It brings a dedicated space for classrooms and learning activities into the Munetios ecosystem.</p>
+      <h2>Designed for classrooms</h2>
+      <p>Classroom is designed to support teachers and students with a focused space for school activities. It builds on Munetios' wider approach to productivity, with a familiar interface for education.</p>
+      <h2>Teacher controls</h2>
+      <p>Munetios WebFilter supports education and teacher-managed environments, including website allow and block controls for classrooms. These controls are part of the wider Munetios education ecosystem.</p>
+      <p>We will share more about Classroom features and availability as the experience continues to develop.</p>`,
+    tags: ["Munetios Classroom", "Education", "Teachers", "Launch"],
+  },
+  {
+    slug: "introducing-munetios-meet",
+    title: "Introducing Munetios Meet",
+    date: "2026-12-04",
+    category: "release",
+    icon: "videocam",
+    summary: "Munetios Meet launched December 4, 2026, bringing video meetings into the Munetios workspace.",
+    body: `<p>On <strong>December 4, 2026</strong>, <strong>Munetios Meet</strong> officially launched, adding video meetings to the Munetios productivity workspace.</p>
+      <h2>Meet and connect</h2>
+      <p>Munetios Meet gives people a dedicated place to connect over video, whether the conversation is about work, school, or keeping in touch.</p>
+      <h2>Part of the Munetios workspace</h2>
+      <p>Meet joins Mail, Calendar, Drive, and OmniWrite as part of the wider Munetios ecosystem. The experience is designed to fit alongside the tools people already use to organize their day and collaborate.</p>
+      <p><a href="https://meet.munetios.com/">Open Munetios Meet</a></p>`,
+    tags: ["Munetios Meet", "Video Meetings", "Collaboration", "Launch"],
+  },
+  {
     slug: "launching-munetios-drive",
     title: "Launching Munetios Drive",
     date: "2026-12-02",

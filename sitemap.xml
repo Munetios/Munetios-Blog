@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://blog.munetios.com/</loc>
-        <lastmod>2026-12-03</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <priority>1.0</priority>
     </url>
     <url>
@@ -129,6 +129,16 @@
     <url>
         <loc>https://blog.munetios.com/?v=2026-12-03-privacy-drive-fix#/post/updates-to-privacy</loc>
         <lastmod>2026-12-03</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://blog.munetios.com/#/post/introducing-munetios-meet</loc>
+        <lastmod>2026-12-04</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://blog.munetios.com/#/post/introducing-munetios-classroom</loc>
+        <lastmod>2026-12-07</lastmod>
         <priority>0.8</priority>
     </url>
 </urlset>

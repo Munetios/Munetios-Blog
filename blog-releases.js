@@ -1,5 +1,24 @@
 export const releases = [
   {
+    slug: "introducing-supervidplayer",
+    title: "Introducing SuperVidPlayer",
+    date: "2026-12-20",
+    category: "release",
+    icon: "smart_display",
+    summary: "SuperVidPlayer has launched: watch and upload videos, create your channel, publish community posts, and connect through comments and live chat.",
+    body: `<p>Today, <strong>December 20, 2026</strong>, we are introducing <strong>SuperVidPlayer</strong>, a video-sharing platform for watching videos, publishing your own content, and connecting with other creators and viewers.</p>
+      <h2>Watch and share videos</h2>
+      <p>Explore videos or upload your own to share with others. SuperVidPlayer brings video publishing into a dedicated experience, whether you're watching or creating.</p>
+      <h2>Build your channel</h2>
+      <p>Create and customize a channel, publish videos and community posts, and engage in conversations through comments and live chat. SuperVidPlayer Studio provides creator tools for managing your content.</p>
+      <h2>Expressive UI</h2>
+      <p>SuperVidPlayer uses an Expressive UI designed for browsing, creating, and navigating across screen sizes.</p>
+      <h2>Available now</h2>
+      <p>SuperVidPlayer launched at video.munetios.com and is now available at its dedicated website: <a href="https://supervidplayer.net/">supervidplayer.net</a>.</p>
+      <p><a href="https://supervidplayer.net/">Open SuperVidPlayer</a></p>`,
+    tags: ["SuperVidPlayer", "Video", "Creators", "Channels", "Launch"],
+  },
+  {
     slug: "introducing-munetios-classroom",
     title: "Introducing Munetios Classroom",
     date: "2026-12-07",

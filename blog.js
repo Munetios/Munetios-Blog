@@ -1,5 +1,5 @@
 import { archive } from "./blog-archive.js";
-import { releases } from "./blog-releases.js?v=2026-12-07-meet-classroom";
+import { releases } from "./blog-releases.js?v=2026-12-20-supervidplayer";
 import { matchLocale, messages } from "./blog-i18n.js?v=2026-12-07-meet-classroom";
 
 const buildVersion = new URL(import.meta.url).searchParams.get("v");

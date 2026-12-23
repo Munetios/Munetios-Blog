@@ -1,4 +1,30 @@
 export const releases = [
+{
+    slug: "updates-to-how-birthdays-work",
+    title: "Updates to how birthdays work. And planning to release Munetios Families",
+    date: "2026-12-23",
+    category: "announcement",
+    icon: "family_group",
+    summary: "We are updating how birthdays work on Munetios, introducing Ages in Account Settings, requiring a birthday for new accounts, and planning to release Munetios Families—without adding age verification or age predictions.",
+    body: `<p>Today, <strong>December 23, 2026</strong>, we are sharing updates on how birthdays work across Munetios, along with our plans to release <strong>Munetios Families</strong>.</p>
+      <h2>Birthday requirement for new accounts</h2>
+      <p>Starting with this update, providing a birthday is now required when creating a new Munetios account.</p>
+      <h2>Introducing Ages</h2>
+      <p>We are introducing <strong>Ages</strong>. In your Account Settings, you can now see your age category alongside your age—for example, <strong>Adult (41)</strong>, <strong>Teen (16)</strong>, <strong>Child (8)</strong>, or <strong>Unconfirmed</strong>.</p>
+      <h2>Age-tailored experiences</h2>
+      <p>Each age group adjusts how your experience and recommendations work across Munetios:</p>
+      <ul>
+        <li><strong>Child:</strong> Recommends Made for kids videos on SuperVidPlayer and suggests topics like School and more.</li>
+        <li><strong>Teen:</strong> Recommends topics like Study and other teen-relevant content.</li>
+        <li><strong>Adult:</strong> Provides standard, regular recommendations.</li>
+      </ul>
+      <p>These recommendations are flexible and can be changed at any time.</p>
+      <h2>No age verification or predictions</h2>
+      <p>To respect your privacy, Munetios will <strong>not</strong> add age verification or age predictions.</p>
+      <h2>Planning to release Munetios Families</h2>
+      <p>As part of these updates, we are also planning to release <strong>Munetios Families</strong> in the future to better support families using Munetios services.</p>`,
+    tags: ["Birthdays", "Ages", "Munetios Families", "Accounts", "Announcement"],
+  },
   {
     slug: "introducing-supervidplayer",
     title: "Introducing SuperVidPlayer",
